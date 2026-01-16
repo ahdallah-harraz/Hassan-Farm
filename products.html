@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Products - Hassan Farm</title>
+  <link rel="stylesheet" href="styles/MyStyle.css">
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1 class="logo">Hassan Farm</h1>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="login.html" class="btn">Login</a></li>
+        </ul>
+      </nav>
+      <div class="cart-header">
+        🛒 Cart: <span id="cart-count">0</span>
+      </div>
+    </div>
+  </header>
+
+  <section class="products">
+    <div class="container">
+      <h2>Our Organic Products</h2>
+      <div class="product-grid">
+
+        <div class="product-card">
+          <img src="images/milk.jpg" alt="Milk" />
+          <h4>Fresh Cow Milk</h4>
+          <p>40.00 L.E / liter</p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+          <img src="images/cheese.jpg" alt="Cheese" />
+          <h4>Creamy Cheese</h4>
+          <p>50.00 L.E / kilo</p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+          <img src="images/butter.jpg" alt="Butter" />
+          <h4>Homemade Butter</h4>
+          <p>250.00 L.E / kilo</p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+          <img src="images/ghee.jpg" alt="Ghee" />
+          <h4>Pure Ghee</h4>
+          <p>200.00 L.E / kilo</p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+          <img src="images/fatir.jpg" alt="Fatir" />
+          <h4>Fatir Meshaltet</h4>
+          <p>100.00 L.E / kilo</p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+          <img src="images/cream.jpg" alt="Cream" />
+          <h4>Thick Cream</h4>
+          <p>60.00 L.E / 250g</p>
+          <button class="add-to-cart">Add to Cart</button>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Hassan Farm. All rights reserved.</p>
+  </footer>
+
+  <script>
+    let cartCount = 0;
+    const buttons = document.querySelectorAll('.add-to-cart');
+    const cartDisplay = document.getElementById('cart-count');
+
+    buttons.forEach(button => {
+      button.addEventListener('click', () => {
+        cartCount++;
+        cartDisplay.textContent = cartCount;
+        button.textContent = 'Added!';
+        setTimeout(() => {
+          button.textContent = 'Add to Cart';
+        }, 1000);
+      });
+    });
+  </script>
+  
+</body>
+</html>

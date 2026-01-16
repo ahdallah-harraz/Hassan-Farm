@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>About Us - Hassan Farm</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="styles/MyStyle.css">
+</head>
+<body>
+
+<header>
+  <div class="container">
+    <h1 class="logo">Hassan Farm</h1>
+    <nav>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="login.html" class="btn">Login</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<section class="about-banner">
+  <h2>About Us</h2>
+  <p>Fresh. Natural. Local.</p>
+</section>
+
+<section class="about-main">
+  <div class="container">
+    <div class="about-text">
+      <h3>Welcome to Hassan Farm</h3>
+      <p>
+        Hassan Farm is a family-owned organic farm delivering high-quality dairy products straight from the source.
+        We are dedicated to sustainable farming and natural food production. Our cows are pasture-raised and our
+        products are made with care, without any additives or preservatives.
+      </p>
+      <p>
+        Whether it's fresh milk, butter, ghee, or our signature fatir, you can taste the difference that passion
+        and tradition bring. Join our growing community that believes in real, wholesome food.
+      </p>
+    </div>
+    <div class="about-image">
+      <img src="images/farm-team.jpg" alt="Hassan Farm View">
+    </div>
+  </div>
+</section>
+
+<footer>
+  <p>&copy; 2025 Hassan Farm. All rights reserved.</p>
+</footer>
+
+<script>
+  window.addEventListener('scroll', () => {
+    document.querySelectorAll('.about-text, .about-image').forEach(el => {
+      const top = el.getBoundingClientRect().top;
+      const triggerPoint = window.innerHeight * 0.9;
+      if (top < triggerPoint) {
+        el.style.opacity = 1;
+        el.style.transform = 'translateY(0)';
+        el.style.transition = 'all 1s ease';
+      }
+    });
+  });
+</script>
+
+</body>
+</html>

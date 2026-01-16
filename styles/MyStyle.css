@@ -1,0 +1,546 @@
+/* Reset and basic styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background: #f4fdf4;
+  color: #333;
+}
+.container {
+  width: 100%;
+  margin: auto;
+  max-width: 1250px;
+}
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Header */
+header {
+  background: linear-gradient(to right, #4CAF50, #2196F3);
+  color: white;
+  padding: 10px 0;
+  position: sticky;
+  z-index:999;
+  top:0;
+}
+.logo {
+  font-size: 1.8em;
+  font-weight: bold;
+}
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: flex-end;
+  gap: 20px;
+}
+.nav-links li {
+  display: inline;
+}
+.nav-links .btn {
+  background: white;
+  color: #2196F3;
+  padding: 8px 16px;
+  border-radius: 4px;
+}
+
+/* Hero */
+/* HERO SECTION */
+.hero {
+  position: relative;
+  height: 80vh;
+  background-image: url('img2/farm.jpg');
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  text-align: center;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.4); /* dark overlay for better text visibility */
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+}
+
+.hero-content h1 {
+  font-size: 2.5rem;
+  margin-bottom: 10px;
+}
+
+.hero-content p {
+  font-size: 1.2rem;
+  margin-bottom: 20px;
+}
+
+.shop-btn {
+  display: inline-block;
+  padding: 10px 20px;
+  background: #28a745;
+  color: white;
+  text-decoration: none;
+  border-radius: 4px;
+  font-weight: bold;
+  transition: background 0.3s;
+}
+
+.shop-btn:hover {
+  background: #218838;
+}
+
+
+
+/* Products */
+.products {
+  padding: 40px 5px;
+  background: #E3F2FD;
+  text-align: center;
+}
+.product-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  margin-top: 30px;
+}
+.product-card {
+  background: white;
+  border-radius: 10px;
+  padding: 15px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.product-card img {
+  width: 30%;
+  border-radius: 8px;
+}
+.product-card button {
+  margin-top: 10px;
+  background: #2196F3;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+}
+
+
+
+/* Contact */
+.contact {
+  padding: 60px 20px;
+  background: #ffffff;
+}
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+.contact input, .contact textarea {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+.contact button {
+  background: #4CAF50;
+  color: white;
+  padding: 10px;
+  border: none;
+  border-radius: 5px;
+}
+
+/* Footer */
+footer {
+  background: #2196F3;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+
+
+}
+/* Login Page */
+body, html {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Animated background */
+.background {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: url('../images/farm.jpg') no-repeat center center/cover;
+  z-index: -1;
+  animation: animateBg 10s linear infinite;
+}
+@keyframes animateBg {
+  100% {
+    filter: hue-rotate(360deg);
+  }
+}
+
+/* Login Box Styling */
+.login-box {
+  width: 400px;
+  margin: auto;
+  margin-top: 100px;
+  padding: 30px;
+  border-radius: 20px;
+  background-color: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+  color: #ffffff;
+}
+
+.login-box h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #2e7d32;
+}
+
+/* Input box styling */
+.input-box {
+  position: relative;
+  margin-bottom: 30px;
+}
+.input-box input {
+  width: 100%;
+  padding: 10px;
+  background: transparent;
+  border: none;
+  border-bottom: 2px solid white;
+  color: #fff;
+  font-size: 1em;
+  outline: none;
+}
+.input-box label {
+  position: absolute;
+  top: 10px;
+  left: 5px;
+  color: #2e7d32;
+  transition: 0.3s ease;
+  pointer-events: none;
+}
+.input-box input:focus ~ label,
+.input-box input:valid ~ label {
+  top: -15px;
+  font-size: 0.85em;
+  color: #2e7d32;
+}
+
+.input-box .icon {
+  position: absolute;
+  right: 10px;
+  top: 10px;
+  color: #2e7d32;
+  font-size: 1.2em;
+}
+
+/* Remember & Forgot */
+.remember-forgot {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9em;
+  margin-bottom: 20px;
+}
+.remember-forgot a {
+  color: #2e7d32;
+  text-decoration: none;
+}
+.remember-forgot a:hover {
+  text-decoration: underline;
+}
+
+.remember-forgot label {
+  color: #2e7d32; 
+  font-weight: bold;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  background: #2e7d32;
+  color: white;
+  font-size: 1em;
+  font-weight: bold;
+  border-radius: 30px;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+button:hover {
+  background: #2e7d32;
+}
+
+/* Register link */
+.register-link {
+  text-align: center;
+  margin-top: 15px;
+  font-size: 0.9em;
+}
+.register-link a {
+  color: #2e7d32;
+  font-weight: 600;
+}
+.register-link a:hover {
+  text-decoration: underline;
+}
+
+
+
+
+
+}
+/* products page */
+.products-page h2 {
+  text-align: center;
+  color: #2e7d32;
+  margin: 40px 0 20px;
+}
+.products-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 30px;
+  padding: 20px;
+}
+.products-list .product-card {
+  width: 250px;
+}
+.cart-header {
+  text-align: right;
+  font-size: 1.2em;
+  margin: 20px;
+  color: #2e7d32;
+  font-weight: bold;
+}
+
+.product {
+  border: 1px solid #ccc;
+  padding: 15px;
+  margin: 10px;
+  border-radius: 10px;
+  text-align: center;
+}
+
+.product button {
+  background-color: #2e7d32;
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  margin-top: 10px;
+  cursor: pointer;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+.product button:hover {
+  background-color: #66bb6a;
+}
+
+
+
+
+/*about page*/
+.about-banner {
+  background: linear-gradient(to right, #4CAF50, #2196F3);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.about-banner h2 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.about-main {
+  padding: 60px 20px;
+  background-color: #f9f9f9;
+}
+
+.about-main .container {
+  max-width: 800px;
+  margin: auto;
+  text-align: center;
+}
+
+.about-text h3 {
+  font-size: 2em;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.about-text p {
+  font-size: 1.1em;
+  margin-bottom: 20px;
+  color: #555;
+}
+
+.about-image {
+  margin-top: 40px;
+}
+
+.about-image img {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+.about-text, .about-image {
+  opacity: 0;
+  transform: translateY(20px);
+}
+
+
+
+
+/*social*/
+.social-tiles {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 0;
+  background: #f4fdf4;
+}
+
+.social-tiles ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  padding: 0;
+}
+
+.social-tiles li {
+  position: relative;
+  transform-style: preserve-3d;
+  perspective: 1000px;
+}
+
+.social-tiles a {
+  display: block;
+  padding: 20px 30px;
+  background: #fff;
+  color: #;
+  font-weight: 600;
+  text-align: center;
+  border-radius: 10px;
+  box-shadow: 0 10px 15px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+  position: relative;
+  transform: rotate(-30deg) skew(25deg) translate(0,0);
+  box-shadow: -20px 20px 10px #00000080;
+}
+
+
+.social-tiles a::before,
+.social-tiles a::after {
+  content: '';
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  border-radius: 10px;
+  top: 0;
+  left: 0;
+  z-index: -1;
+  transition: 0.3s;
+}
+li:Hover .fa-brands,
+li:Hover span {
+	color: #fff;
+}
+
+.social-tiles li:nth-child(1):hover a {
+  background: #3b5998;
+}
+.social-tiles li:nth-child(1):hover a::before {
+  background: #2d4373;
+}
+.social-tiles li:nth-child(1):hover a::after {
+  background: #4c66a4;
+}
+
+.social-tiles li:nth-child(2):hover a {
+  background: #1da1f2;
+}
+.social-tiles li:nth-child(2):hover a::before {
+  background: #0d95e8;
+}
+.social-tiles li:nth-child(2):hover a::after {
+  background: #1a8cd8;
+}
+
+.social-tiles li:nth-child(3):hover a {
+  background: #000000;
+}
+.social-tiles li:nth-child(3):hover a::before {
+  background: #ffffff;
+}
+.social-tiles li:nth-child(3):hover a::after {
+  background: #dd4b39;
+}
+
+.social-tiles li:nth-child(4):hover a {
+  background: #e4405f;
+}
+.social-tiles li:nth-child(4):hover a::before {
+  background: #d81c3f;
+}
+.social-tiles li:nth-child(4):hover a::after {
+  background: #e4405f;
+}
+.social-tiles li:hover {
+  transform: rotateX(10deg) rotateY(10deg);
+}
+
+
+
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .nav-links {
+    flex-direction: column;
+    align-items: flex-end;
+  }
+  .hero-content h2 {
+    font-size: 1.8em;
+  }
+  .about-content {
+    flex-direction: column;
+    text-align: center;
+  }
+  .about-image img {
+    width: 80%;
+  }
+}
+@media (max-width: 480px) {
+  .login-box {
+    width: 90%;
+    margin-top: 60px;
+    padding: 20px;
+  }
+}
